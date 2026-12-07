@@ -46,10 +46,14 @@
 @font-face{font-family:'Fira Sans';font-weight:300;font-display:swap;src:url(/only-you/assets/fonts/fira-sans-cyrillic-300-normal.woff2) format('woff2');unicode-range:U+0400-045F;}
 @font-face{font-family:'Fira Sans';font-weight:500;font-display:swap;src:url(/only-you/assets/fonts/fira-sans-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F;}
 @font-face{font-family:'Fira Sans';font-weight:500;font-display:swap;src:url(/only-you/assets/fonts/fira-sans-cyrillic-500-normal.woff2) format('woff2');unicode-range:U+0400-045F;}
-html{background:#1b2039;color:#fff;font:300 19px/1.5 'Fira Sans',sans-serif;-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-main{max-width:620px;padding:48px 24px;text-align:center}
-.rune{width:56px;height:56px;margin:0 auto 24px;display:block}
+html{background:#040812;color:#fff;font:300 19px/1.5 'Fira Sans',sans-serif;-webkit-text-size-adjust:100%}
+/* фон — небо из шапки лонгрида; пол неба #040812 */
+body{margin:0;min-height:100vh;box-sizing:border-box;padding:48px 24px;display:flex;align-items:center;justify-content:center;background:#040812 url(/only-you/assets/header/only-you-header-dark-2560.webp) center/cover no-repeat fixed}
+@media (max-width:2240px){body{background-image:url(/only-you/assets/header/only-you-header-dark-1920.webp)}}
+@media (max-width:1632px){body{background-image:url(/only-you/assets/header/only-you-header-dark-1312.webp)}}
+/* подложка вокруг текста: цвет страницы лонгрида, внутренние отступы 48 px */
+main{max-width:620px;padding:48px;background:#1b2039;text-align:center}
+.rune{width:60px;height:60px;margin:0 auto 22px;display:block}
 h1{font-weight:500;font-size:34px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
 .sub{font-size:21px;line-height:1.35;margin:0 0 18px;text-wrap:balance}
 .by{color:#a5a7b3;margin:0 0 24px}
@@ -61,12 +65,14 @@ h1{font-weight:500;font-size:34px;line-height:1.2;margin:0 0 8px;text-wrap:balan
 a{color:#5c9eff}
 a:visited{color:#a5abd1}
 .read a:visited{color:#fff}
-@media (max-width:520px){html{font-size:17px}h1{font-size:27px}.sub{font-size:18px}}
+@media (max-width:767px){body{background-image:url(/only-you/assets/header/only-you-header-dark-1080.webp);background-attachment:scroll}}
+/* телефон: подложка во всю ширину, небо видно сверху и снизу */
+@media (max-width:520px){html{font-size:17px}h1{font-size:27px}.sub{font-size:18px}body{padding:64px 0}main{padding:40px 24px}}
 </style>
 </head>
 <body>
 <main>
-<img class="rune" src="/favicon.svg" alt="">
+<img class="rune" src="/rune.svg" alt="">
 <h1>Proof of Jayce and Viktor’s romantic love in Arcane</h1>
 <p class="sub">Evidence from film studies, story structure, and neuroscience</p>
 <p class="by">by Irina Stolyarova</p>
